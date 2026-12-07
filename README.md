@@ -32,6 +32,11 @@ Open `http://localhost:3000`.
 
 > **Note:** This panel is free to use. The ShardStats sidebar vote module and footer attribution are part of the core layout runtime and must remain intact.
 
+### Custom / Advanced Design Services
+Looking for a fully custom, high-end MMORPG server website & web panel? We also offer paid custom design & development services.
+- **Example (MU Online Server Design):** [veyloramu.com](https://veyloramu.com)
+- **Contact:** `hellonullen@gmail.com`
+
 ---
 
 ## Türkçe Rehber
@@ -59,3 +64,8 @@ Tarayıcıdan `http://localhost:3000` adresini açın.
 3. Gerçek veritabanı için `demoMode: false` yapıp `db` altındaki MSSQL bilgilerinizi girin.
 
 > **Not:** Panel ücretsizdir. Sidebar'daki ShardStats oy modülü ve footer bağlantısı çekirdek şablonun parçasıdır; kaldırılmaması gerekir.
+
+### Özel / Gelişmiş Tasarım Hizmeti
+Sunucunuz için tamamen size özel, gelişmiş bir MMORPG web sitesi ve panel tasarımı isterseniz ücretli olarak özel geliştirme yapabiliriz.
+- **Örnek Çalışma (MU Online Sunucu Tasarımı):** [veyloramu.com](https://veyloramu.com)
+- **İletişim:** `hellonullen@gmail.com`
