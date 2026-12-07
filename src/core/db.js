@@ -46,6 +46,14 @@ const demoState = {
     { rank: 4, name: "Eclipse", level: 4, members: 36, itemPoints: 139800 },
     { rank: 5, name: "IronGuard", level: 4, members: 32, itemPoints: 121500 },
   ],
+  uniqueKills: [
+    { unique: "Medusa", killer: "Kaelen", time: "12m ago", tier: "legend" },
+    { unique: "Lord Yarkan", killer: "Ragnarok", time: "38m ago", tier: "epic" },
+    { unique: "Demon Shaitan", killer: "Seraphina", time: "1h ago", tier: "epic" },
+    { unique: "Isyutaru", killer: "ShadowBlade", time: "2h ago", tier: "rare" },
+    { unique: "Uruchi", killer: "Aurelius", time: "3h ago", tier: "rare" },
+    { unique: "Tiger Girl", killer: "Nyx", time: "4h ago", tier: "normal" },
+  ],
 };
 
 let poolPromise = null;
@@ -100,6 +108,10 @@ function createDataService(config, ssCtx) {
 
     async getNews() {
       return demoState.news;
+    },
+
+    async getUniqueKills() {
+      return demoState.uniqueKills;
     },
 
     async getRankings() {

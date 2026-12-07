@@ -53,6 +53,25 @@
     setInterval(tick, 1000);
   }
 
+  // Event Countdowns
+  const countdownEls = Array.from(document.querySelectorAll("[data-countdown]"));
+  if (countdownEls.length) {
+    const startSec = Math.floor(Date.now() / 1000);
+    const updateCountdowns = () => {
+      const nowSec = Math.floor(Date.now() / 1000);
+      countdownEls.forEach((el) => {
+        const interval = parseInt(el.getAttribute("data-countdown") || "3600", 10);
+        const rem = interval - ((nowSec - startSec + 420) % interval);
+        const h = String(Math.floor(rem / 3600)).padStart(2, "0");
+        const m = String(Math.floor((rem % 3600) / 60)).padStart(2, "0");
+        const s = String(rem % 60).padStart(2, "0");
+        el.textContent = `${h}:${m}:${s}`;
+      });
+    };
+    updateCountdowns();
+    setInterval(updateCountdowns, 1000);
+  }
+
   // Copy IP button
   const ipBtn = document.querySelector("[data-copy-ip]");
   if (ipBtn) {

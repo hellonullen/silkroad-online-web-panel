@@ -15,7 +15,11 @@ app.use(express.static(path.join(__dirname, "..", "public")));
 app.use(integrityMiddleware(ssCtx));
 
 app.get("/", async (req, res) => {
-  const [status, news] = await Promise.all([db.getServerStatus(), db.getNews()]);
+  const [status, news, uniques] = await Promise.all([
+    db.getServerStatus(),
+    db.getNews(),
+    db.getUniqueKills(),
+  ]);
   const newsCards = news
     .map(
       (n) => `
@@ -31,6 +35,23 @@ app.get("/", async (req, res) => {
     )
     .join("");
 
+  const uniqueRows = uniques
+    .map(
+      (u) => `
+      <div class="unique-row">
+        <div class="unique-row__left">
+          <span class="unique-dot unique-dot--${escapeHtml(u.tier)}"></span>
+          <strong>${escapeHtml(u.unique)}</strong>
+        </div>
+        <div class="unique-row__right">
+          <span>killed by <strong class="text-gold">${escapeHtml(u.killer)}</strong></span>
+          <small>${escapeHtml(u.time)}</small>
+        </div>
+      </div>
+    `
+    )
+    .join("");
+
   const content = `
     <section class="panel-card">
       <div class="panel-card__head">
@@ -39,6 +60,16 @@ app.get("/", async (req, res) => {
       </div>
       <div class="panel-card__body news-list">
         ${newsCards}
+      </div>
+    </section>
+
+    <section class="panel-card">
+      <div class="panel-card__head">
+        <span class="panel-card__title">Recent Unique Kills</span>
+        <span class="ss-badge">LIVE FEED</span>
+      </div>
+      <div class="panel-card__body unique-list">
+        ${uniqueRows}
       </div>
     </section>
 

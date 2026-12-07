@@ -95,6 +95,27 @@ function renderPage({ config, ssCtx, status, activeNav, title, content }) {
         </div>
       </section>
 
+      <section class="panel-card">
+        <div class="panel-card__head">
+          <span class="panel-card__title">Event Schedule</span>
+          <span class="demo-pill">UTC</span>
+        </div>
+        <div class="panel-card__body event-list">
+          <div class="event-row">
+            <span>Fortress War</span>
+            <strong class="text-gold" data-countdown="7200">--:--:--</strong>
+          </div>
+          <div class="event-row">
+            <span>Battle Arena</span>
+            <strong data-countdown="1800">--:--:--</strong>
+          </div>
+          <div class="event-row">
+            <span>Capture the Flag</span>
+            <strong data-countdown="3600">--:--:--</strong>
+          </div>
+        </div>
+      </section>
+
       ${renderVoteSidebarWidget(ssCtx, config.server.name)}
     </aside>
   </main>
