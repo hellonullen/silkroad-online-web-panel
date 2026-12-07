@@ -11,6 +11,7 @@ A lightweight, ready-to-run Silkroad Online private server web panel built with 
 ### Features
 - **Instant Demo Mode (`demoMode: true`)** — preview the entire panel without MSSQL.
 - **Real Silkroad MSSQL Support** — `TB_User` registration, `_Char` & `_Guild` rankings, `_ShardCurrentUser` online counter.
+- **Unique Kills Feed & Event Schedule** — Recent Unique Kills tracker and live Fortress War / Battle Arena / CTF countdown timers.
 - **ShardStats Vote & Live Banner** — built-in sidebar vote button + `160x248` live server banner.
 - **Automatic Vote-for-Silk Webhook** — `POST /webhook/shardstats` grants Silk (`SK_Silk`) automatically when players vote on [ShardStats](https://shardstats.com).
 
@@ -38,6 +39,7 @@ Open `http://localhost:3000`.
 ### Özellikler
 - **Anında Demo Modu (`demoMode: true`)** — MSSQL bağlamadan paneli tek komutla canlı görebilirsiniz.
 - **Gerçek Silkroad MSSQL Desteği** — `TB_User` kayıt, `_Char` & `_Guild` sıralaması, `_ShardCurrentUser` online oyuncu sayacı.
+- **Unique Kills & Etkinlik Takvimi** — Son Unique öldürmeleri akışı ve canlı Fortress War / Battle Arena / CTF geri sayım sayaçları.
 - **ShardStats Vote & Canlı Banner** — Sidebar'da hazır oy verme butonu ve `160x248` canlı sunucu bannerı.
 - **Otomatik Vote-for-Silk Webhook** — Oyuncular [ShardStats](https://shardstats.com) üzerinden oy verdiğinde `POST /webhook/shardstats` ile `SK_Silk` tablosuna otomatik Silk yüklenir.
 
